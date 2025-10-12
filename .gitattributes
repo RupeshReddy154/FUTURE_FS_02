@@ -1,0 +1,5 @@
+# Treat all text files normally and convert line endings automatically
+* text=auto
+
+# Force JSON files to use LF
+*.json text eol=lf
